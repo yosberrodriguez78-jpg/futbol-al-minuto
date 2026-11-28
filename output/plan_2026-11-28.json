@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-11-28",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nA defence fit for relegation - no Man Utd honeymoon for Pochettino.\nMauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?\nFuente: BBC Sport.\n\nPochettino's Man Utd in crisis after Brentford battering.\nManchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.\nFuente: BBC Sport.\n\nLongstaff scores twice as Leeds stay in hunt for Europe.\nSean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season.\nFuente: BBC Sport.\n\nIpswich and Villa extend winless runs with draw.\nIpswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven.\nFuente: BBC Sport.\n\nFrom jeers to European dreams - how Farke transformed Leeds.\nLeeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+          "description": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Pochettino's Man Utd in crisis after Brentford battering",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Longstaff scores twice as Leeds stay in hunt for Europe",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cq5y1pn7j72ro?at_medium=RSS&at_campaign=rss",
+          "description": "Sean Longstaff scores two goals and sets up another as Leeds United cruises past Coventry City to boost their hopes of playing European football next season."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Ipswich and Villa extend winless runs with draw",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c65y1ee1qzx7o?at_medium=RSS&at_campaign=rss",
+          "description": "Ipswich hold Aston Villa to a draw in their Premier League clash, leaving the Tractor Boys six games without a win while Villa have yet to take victory in seven."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "From jeers to European dreams - how Farke transformed Leeds",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c60rk07wp22vo?at_medium=RSS&at_campaign=rss",
+          "description": "Leeds United fans are starting to dream of Europe after climbing to sixth in the Premier League - but what is behind the Whites' rise under boss Daniel Farke?"
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nBrentford aim for 'special things' after ending 89-year Old Trafford wait.\nBrentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United.\nFuente: BBC Sport.\n\nChelsea eye Estevao swap with Barca - Sunday's gossip.\nChelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more.\nFuente: BBC Sport.\n\nWhose Man Utd days look numbered? Player ratings v Brentford.\nCallum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated.\nFuente: BBC Sport.\n\nLens striker Sima scores five goals in 38 minutes.\nAbdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1.\nFuente: BBC Sport.\n\nDifficult to be positive after Brentford loss - Pochettino.\nManchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Brentford aim for 'special things' after ending 89-year Old Trafford wait",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cm782446d9n6o?at_medium=RSS&at_campaign=rss",
+          "description": "Brentford have set their sights on Europe after ending 89-year wait for away victory against Manchester United."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Chelsea eye Estevao swap with Barca - Sunday's gossip",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6jre5ypznleo?at_medium=RSS&at_campaign=rss",
+          "description": "Chelsea want to swap Estevao Willian for Barcelona's Fermin Lopez, Aston Villa might terminate Alejandro Garnacho's loan, Fulham are trying to hold on to Calvin Bassey, plus more."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Whose Man Utd days look numbered? Player ratings v Brentford",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6x2wjegj9nko?at_medium=RSS&at_campaign=rss",
+          "description": "Callum Wilson scored twice as Brentford secured their first victory at Old Trafford since 1937 and kept Manchester United in relegation trouble - how they rated."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Lens striker Sima scores five goals in 38 minutes",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cw05399rqzqvo?at_medium=RSS&at_campaign=rss",
+          "description": "Abdallah Sima becomes the first the first player to score five goals in a game in Europe’s big five leagues since 2018 as Lens beat Angers in Ligue 1."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Difficult to be positive after Brentford loss - Pochettino",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cmlyd70nd775o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United Mauricio Pochettino says it is \"difficult to be positive\" after their four-goal home thrashing at the hands of Brentford, but that \"it is only a matter of time\" before things improve for the club."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nEurope-chasing Leeds can 'dream big' - Farke.\nLeeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003.\nFuente: BBC Sport.\n\n4-0 win over Man Utd a 'surreal' feeling - Andrews.\nBrentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance.\nFuente: BBC Sport.\n\nLampard credits high-flying Leeds after 3-0 loss.\nCoventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play.\nFuente: BBC Sport.\n\nGibbs-White scores twice as Forest beat struggling Chelsea.\nIgor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side, who lose their third Premier League game in a row.\nFuente: BBC Sport.\n\nHow a football team rebuilt after 19 players died in plane crash.\nHow a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Europe-chasing Leeds can 'dream big' - Farke",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cwdr1k85kgexo?at_medium=RSS&at_campaign=rss",
+          "description": "Leeds United manager Daniel Farke post match reaction as his side got a strong three goal win to keep in the hunt for European football for the first time since 2003."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "4-0 win over Man Utd a 'surreal' feeling - Andrews",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cq36gj9x0kn9o?at_medium=RSS&at_campaign=rss",
+          "description": "Brentford head coach Keith Andrews is full of praise for his side after their massive 4-0 win at Old Trafford, highlighting their mentality to \"block out the noise\" and focus on their performance."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Lampard credits high-flying Leeds after 3-0 loss",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cm36gj95y3kgo?at_medium=RSS&at_campaign=rss",
+          "description": "Coventry City head coach Frank Lampard post match reaction to his sides disappointing loss to Leeds United that leaves them three points above the drop with the clubs below them still to play."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Gibbs-White scores twice as Forest beat struggling Chelsea",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cm5y10n8e737o?at_medium=RSS&at_campaign=rss",
+          "description": "Igor Jesus' stunning volley and two goals from Morgan Gibbs-White help Nottingham Forest beat a struggling Chelsea side, who lose their third Premier League game in a row."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "How a football team rebuilt after 19 players died in plane crash",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
+          "description": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives."
+        }
+      ]
+    }
+  ]
+}

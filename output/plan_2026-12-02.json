@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-02",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nPremier League panel backs Yoro red despite FA overturning ban.\nThe Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool.\nFuente: BBC Sport.\n\nDid Man City make a mistake in selling Trafford to Leeds?.\nJames Trafford will renew a goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.\nFuente: BBC Sport.\n\nStaying in London for 53 days - how Arsenal schedule compares to rivals.\nThe festive fixture schedule is one of the most chaotic periods in football, but  Arsenal will not travel outside of London again until 16 January.\nFuente: BBC Sport.\n\nEx-Wales boss Coleman named Lithuania head coach.\nFormer Wales manager Chris Coleman has been appointed head coach of Lithuania.\nFuente: BBC Sport.\n\nFrom non-league to Premier League - Thomas-Asante relishes fairytale rise.\nCoventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Premier League panel backs Yoro red despite FA overturning ban",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss",
+          "description": "The Premier League's Key Match Incidents Panel rules that referee Sam Barrott was correct to send off Manchester United's Leny Yoro against Liverpool."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+          "description": "James Trafford will renew a goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Staying in London for 53 days - how Arsenal schedule compares to rivals",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+          "description": "The festive fixture schedule is one of the most chaotic periods in football, but  Arsenal will not travel outside of London again until 16 January."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Ex-Wales boss Coleman named Lithuania head coach",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cw23jereknexo?at_medium=RSS&at_campaign=rss",
+          "description": "Former Wales manager Chris Coleman has been appointed head coach of Lithuania."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+          "description": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nBayern still want Ngumoha deal - Wednesday's gossip.\nBayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return.\nFuente: BBC Sport.\n\nBoy, 10, removed from stadium over alleged racial abuse.\nPolice are investigating the allegation during Grimsby Town's match against Colchester City.\nFuente: BBC Sport.\n\nNorthampton sack boss Hogg after poor start.\nNorthampton Town sack manager Chris Hogg after a poor start to the season leaves the Cobblers near the League Two relegation zone.\nFuente: BBC Sport.\n\nAmerican dream: The growing MLS influence in the Championship.\nMajor League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market.\nFuente: BBC Sport.\n\nWho am I? Plus today's other quizzes.\nTest your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Bayern still want Ngumoha deal - Wednesday's gossip",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c85y12w992vqo?at_medium=RSS&at_campaign=rss",
+          "description": "Bayern Munich remain keen on Rio Ngumoha, Manchester United interested in Spain striker and Getafe would consider Alejandro Garnacho return."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Boy, 10, removed from stadium over alleged racial abuse",
+          "link": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+          "description": "Police are investigating the allegation during Grimsby Town's match against Colchester City."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Northampton sack boss Hogg after poor start",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqn49j27ze0zo?at_medium=RSS&at_campaign=rss",
+          "description": "Northampton Town sack manager Chris Hogg after a poor start to the season leaves the Cobblers near the League Two relegation zone."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "American dream: The growing MLS influence in the Championship",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmp86e979edpo?at_medium=RSS&at_campaign=rss",
+          "description": "Major League Soccer is increasingly becoming a happy hunting ground for Championship clubs in the transfer market."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Who am I? Plus today's other quizzes",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2vz178n8o?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nLack of cutting edge proves costly for 'surprised' Scotland.\nScotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.\nFuente: BBC Sport.\n\nEmegha - the poster boy who could save Chelsea.\nStriker Emmanuel Emegha's impact has been the one real positive for Chelsea of late - so what's behind this success story and could he replace Joao Pedro?\nFuente: BBC Sport.\n\nWilcox out, anyone else? What does it mean for Pochettino and Man Utd?.\nManchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?\nFuente: BBC Sport.\n\nTitle race, Tynecastle teaser & tight margins - Premiership key issues.\nAll 12 Scottish Premiership sides are involved in Wednesday evening games, but what are the key issues at the top and bottom of the table?\nFuente: BBC Sport.\n\nNeymar 'never wanted to leave' PSG after Mbappe fallout.\nNeymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
+          "description": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Emegha - the poster boy who could save Chelsea",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c61k900r0yleo?at_medium=RSS&at_campaign=rss",
+          "description": "Striker Emmanuel Emegha's impact has been the one real positive for Chelsea of late - so what's behind this success story and could he replace Joao Pedro?"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Title race, Tynecastle teaser & tight margins - Premiership key issues",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr86876121z2o?at_medium=RSS&at_campaign=rss",
+          "description": "All 12 Scottish Premiership sides are involved in Wednesday evening games, but what are the key issues at the top and bottom of the table?"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
+          "description": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023."
+        }
+      ]
+    }
+  ]
+}

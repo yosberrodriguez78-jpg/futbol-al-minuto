@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-03",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nPro Ref admits VAR error over Gyokeres handball.\nReferees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.\nFuente: BBC Sport.\n\n£65 for seven matches - Women's World Cup praised for not pricing out fans.\nWith tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is receiving plaudits.\nFuente: BBC Sport.\n\nKilmarnock sack manager McCann - reaction, analysis & have your say.\nKilmarnock sack manager Neil McCann after less than a year in charge with the club rooted to the bottom of the Scottish Premiership.\nFuente: BBC Sport.\n\nLamine Yamal out for a month with hamstring injury.\nBarcelona forward Lamine Yamal is ruled out until at least the new year with a hamstring injury.\nFuente: BBC Sport.\n\nPochettino makes worst Man Utd start for 105 years - next, a 'must-win' game.\nMauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Pro Ref admits VAR error over Gyokeres handball",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+          "description": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "£65 for seven matches - Women's World Cup praised for not pricing out fans",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmx29pk5nplvo?at_medium=RSS&at_campaign=rss",
+          "description": "With tickets working out at under £10 per game, Fifa's ticket pricing for next year's Women's World Cup in Brazil is receiving plaudits."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Kilmarnock sack manager McCann - reaction, analysis & have your say",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnwr38lkno?at_medium=RSS&at_campaign=rss",
+          "description": "Kilmarnock sack manager Neil McCann after less than a year in charge with the club rooted to the bottom of the Scottish Premiership."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Lamine Yamal out for a month with hamstring injury",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jg8dymdko?at_medium=RSS&at_campaign=rss",
+          "description": "Barcelona forward Lamine Yamal is ruled out until at least the new year with a hamstring injury."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+          "description": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nClarke 'one phone call away' from return to management.\nSteve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management.\nFuente: BBC Sport.\n\nHow Genk goalkeepers became envy of Europe.\nEurope's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.\nFuente: BBC Sport.\n\nCardiff boss sickened by racist abuse of Cabango.\nCardiff City head coach Brian Barry-Murphy condemns racist abuse of Swansea City defender Ben Cabango following Sunday's south Wales derby.\nFuente: BBC Sport.\n\nFrom plastic pitch to PSG - Askou's transformational year.\nA year on from a stalemate at Falkirk, Toulouse boss Jens Berthel Askou faces PSG in Ligue 1. The Dane tells BBC Scotland about a transformational 12 months.\nFuente: BBC Sport.\n\nEstevao's escape act drags Chelsea's Alonso back from crisis point.\nChelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Clarke 'one phone call away' from return to management",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
+          "description": "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "How Genk goalkeepers became envy of Europe",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
+          "description": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Cardiff boss sickened by racist abuse of Cabango",
+          "link": "https://www.bbc.co.uk/sport/football/articles/crwy48w83e98o?at_medium=RSS&at_campaign=rss",
+          "description": "Cardiff City head coach Brian Barry-Murphy condemns racist abuse of Swansea City defender Ben Cabango following Sunday's south Wales derby."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "From plastic pitch to PSG - Askou's transformational year",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqy7rnmxn014o?at_medium=RSS&at_campaign=rss",
+          "description": "A year on from a stalemate at Falkirk, Toulouse boss Jens Berthel Askou faces PSG in Ligue 1. The Dane tells BBC Scotland about a transformational 12 months."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Estevao's escape act drags Chelsea's Alonso back from crisis point",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+          "description": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nWhat are the latest comeback wins in Premier League history?.\nChelsea's dramatic win over Crystal Palace saw them produce one of the latest comebacks in Premier League history.\nFuente: BBC Sport.\n\nWho am I? Plus today's other quizzes.\nTest your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.\nFuente: BBC Sport.\n\nMan Utd woes continue with defeat at Newcastle.\nManchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.\nFuente: BBC Sport.\n\nHeartbreak for Palace as Chelsea end losing streak in dramatic fashion.\nChelsea strike twice in stoppage time to secure a dramatic victory just as Crystal Palace stood on their brink of their first Premier League win under new manager Thomas Frank.\nFuente: BBC Sport.\n\nArsenal drop points at Brentford after late Ouattara strike.\nArsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "What are the latest comeback wins in Premier League history?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwm2mylmn5m6o?at_medium=RSS&at_campaign=rss",
+          "description": "Chelsea's dramatic win over Crystal Palace saw them produce one of the latest comebacks in Premier League history."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Who am I? Plus today's other quizzes",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr3wg725jnzxo?at_medium=RSS&at_campaign=rss",
+          "description": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Man Utd woes continue with defeat at Newcastle",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Heartbreak for Palace as Chelsea end losing streak in dramatic fashion",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cr8948xy92y9o?at_medium=RSS&at_campaign=rss",
+          "description": "Chelsea strike twice in stoppage time to secure a dramatic victory just as Crystal Palace stood on their brink of their first Premier League win under new manager Thomas Frank."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Arsenal drop points at Brentford after late Ouattara strike",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford."
+        }
+      ]
+    }
+  ]
+}

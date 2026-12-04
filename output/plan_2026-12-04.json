@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-04",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nFernandes needs to show calmness and manners with officials - Pochettino.\nManchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.\nFuente: BBC Sport.\n\nFans will start to trust me when Man Utd win games - Pochettino.\nManchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games.\nFuente: BBC Sport.\n\nEngland unthinkable without 150-cap Bronze.\nLucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday.\nFuente: BBC Sport.\n\n'No plans' to loan out teenager Dowman - Arteta.\nArsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window.\nFuente: BBC Sport.\n\nThe quickest FA Cup goal that will never be watched again.\nGareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Fans will start to trust me when Man Utd win games - Pochettino",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c6zxv1xgyv08o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United head coach Mauricio Pochettino accepts that some of the club's supporters \"don't trust\" him currently but says that will change when the Red Devils start to win games."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "England unthinkable without 150-cap Bronze",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmwy0ngz2yv8o?at_medium=RSS&at_campaign=rss",
+          "description": "Lucy Bronze is in line to make her 150th appearance for her country as England look to confirm their place in the 2027 Women's World Cup on Saturday."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "'No plans' to loan out teenager Dowman - Arteta",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6pw4ng7kg15o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal manager Mikel Arteta says \"there are no plans to do that\" when asked if the Premier League champions were looking to loan out teenage midfielder Max Dowman in the January transfer window."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "The quickest FA Cup goal that will never be watched again",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
+          "description": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nWales ready to deliver in World Cup play-off.\nBoss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history.\nFuente: BBC Sport.\n\nNo Italian scorer in Serie A - a quirk or a warning?.\nNo Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?\nFuente: BBC Sport.\n\nO'Neill wants January signings to boost 'physically lightweight' Celtic.\nManager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January.\nFuente: BBC Sport.\n\nWho is talking rubbish? Sutton's predictions v Count Binface.\nBBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.\nFuente: BBC Sport.\n\nBristol Rovers appoint Evatt as boss.\nBristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Wales ready to deliver in World Cup play-off",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq5y13e901vxo?at_medium=RSS&at_campaign=rss",
+          "description": "Boss Rhian Wilkinson says Wales are \"ready to deliver\" in Saturday's Women's World Cup play-off semi-final second leg against Norway as they chase what would be the greatest result in their history."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "No Italian scorer in Serie A - a quirk or a warning?",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6ly5el9178do?at_medium=RSS&at_campaign=rss",
+          "description": "No Italian scored in Serie A last weekend - but have the Azzurri actually found their world-class striker in Pio Esposito?"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "O'Neill wants January signings to boost 'physically lightweight' Celtic",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq8e053e8r33o?at_medium=RSS&at_campaign=rss",
+          "description": "Manager Martin O'Neill admits Celtic are \"little bit lightweight physically\" and that he hopes to make signings to address that in January."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Who is talking rubbish? Sutton's predictions v Count Binface",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cr7821ved12po?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport football expert Chris Sutton takes on intergalactic space warrior Count Binface, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Bristol Rovers appoint Evatt as boss",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+          "description": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nTwo WSL players apologise for racist language.\nWSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments.\nFuente: BBC Sport.\n\nTime to bring in Bournemouth players? FPL gameweek 14 dilemmas.\nAre Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14.\nFuente: BBC Sport.\n\nWhat to expect in three-way Scottish title race this weekend.\nKris Doolan's debut as Kilmarnock caretaker, Celtic's in-form Camilo Duran and Hearts danger man Claudio Braga are in the spotlight this weekend.\nFuente: BBC Sport.\n\nHow Brighton-style data helped Swans hire new boss.\nWho is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him.\nFuente: BBC Sport.\n\nBBC to show Dundee & Aberdeen Scottish Cup ties.\nBBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Two WSL players apologise for racist language",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6174zy1ylv8o?at_medium=RSS&at_campaign=rss",
+          "description": "WSL players Caitlin Dijkstra and Marisa Olislagers, alongside Netherlands team-mate Janou Levels, apologise for using racist language in historic social media comments."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Time to bring in Bournemouth players? FPL gameweek 14 dilemmas",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cw33g8ky4p0ko?at_medium=RSS&at_campaign=rss",
+          "description": "Are Bournemouth players the wise investment in your FPL team this weekend? BBC Sport FPL expert Heisenberg considers the dilemmas for gameweek 14."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "What to expect in three-way Scottish title race this weekend",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c3vg2n1p5725o?at_medium=RSS&at_campaign=rss",
+          "description": "Kris Doolan's debut as Kilmarnock caretaker, Celtic's in-form Camilo Duran and Hearts danger man Claudio Braga are in the spotlight this weekend."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "How Brighton-style data helped Swans hire new boss",
+          "link": "https://www.bbc.co.uk/sport/football/articles/ck3rg1en52r2o?at_medium=RSS&at_campaign=rss",
+          "description": "Who is Freyr Alexandersson? Swansea City's new head coach introduces himself - and the Swans explain how a Brighton-inspired data company helped them find him."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "BBC to show Dundee & Aberdeen Scottish Cup ties",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c9kgmkmnej5eo?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Scotland will broadcast live television coverage of Brechin City v Dundee and Greenock Morton v Aberdeen in the fourth round of the Scottish Cup."
+        }
+      ]
+    }
+  ]
+}

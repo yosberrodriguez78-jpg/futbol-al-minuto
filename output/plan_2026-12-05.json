@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-05",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nRaphinha se une a la fiesta y anota para goleada del Barcelona ante Celta.\nEl brasileño inició en la banca pero entró en el segundo tiempo.\nFuente: ESPN.\n\nMourinho dice que Endrick no le ha pedido salir.\nEl técnico del Real Madrid, fiel a su estilo, advirtió que \"ningún\" jugador le ha pedido salir en invierno.\nFuente: ESPN.\n\nHaaland, el anhelo del Barça, visita el Camp Nou.\nEl delantero del City será uno de los grandes protagonistas del duelo de este martes por la Champions League. Laporta nunca ocultó su admiración por el noruego, cuyo futuro vuelve a generar interrogantes.\nFuente: ESPN.\n\nF1: Ferrari responde a Hamilton sobre Leclerc.\nFred Vasseur, jefe de equipo de Ferrari, dijo que recibió la recomendación de Hamilton sobre cómo competir contra Leclerc en la pista.\nFuente: ESPN.\n\nMulta a Shough por no dejar cancha tras lesión.\nSough sufrió una separación en el hombro que lo mantendrá fuera durante varias semanas, si no el resto de la temporada\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Raphinha se une a la fiesta y anota para goleada del Barcelona ante Celta",
+          "link": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401882783/celta-vigo-barcelona",
+          "description": "El brasileño inició en la banca pero entró en el segundo tiempo."
+        },
+        {
+          "source": "ESPN",
+          "title": "Mourinho dice que Endrick no le ha pedido salir",
+          "link": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17604537/real-madrid-laliga-mourinho-endrick-deco-negreira",
+          "description": "El técnico del Real Madrid, fiel a su estilo, advirtió que \"ningún\" jugador le ha pedido salir en invierno."
+        },
+        {
+          "source": "ESPN",
+          "title": "Haaland, el anhelo del Barça, visita el Camp Nou",
+          "link": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17601099/haaland-el-fichaje-sonado-de-barcelona-visita-el-camp-nou",
+          "description": "El delantero del City será uno de los grandes protagonistas del duelo de este martes por la Champions League. Laporta nunca ocultó su admiración por el noruego, cuyo futuro vuelve a generar interrogantes."
+        },
+        {
+          "source": "ESPN",
+          "title": "F1: Ferrari responde a Hamilton sobre Leclerc",
+          "link": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17600290/ferrari-lewis-hamilton-leclerc-propuesta-accidentes",
+          "description": "Fred Vasseur, jefe de equipo de Ferrari, dijo que recibió la recomendación de Hamilton sobre cómo competir contra Leclerc en la pista."
+        },
+        {
+          "source": "ESPN",
+          "title": "Multa a Shough por no dejar cancha tras lesión",
+          "link": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17605915/nfl-saints-tyler-shough-multa-50k-lesion-dejar-cancha",
+          "description": "Sough sufrió una separación en el hombro que lo mantendrá fuera durante varias semanas, si no el resto de la temporada"
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nCristiano y Quiñones discutieron por un penal.\nEl portugués y el mexicano intercambiaron argumentos por una decisión arbitral que fue anulada tras la revisión del VAR en el duelo entre Al-Qadisiya y Al-Nassr.\nFuente: ESPN.\n\nJugadora de Florida dijo fue \"atacada físicamente\".\nMoriah Murray, de las Gators, declaró en redes sociales que fue \"atacada físicamente\" durante un incidente involucrando a sus compañeras de equipo.\nFuente: ESPN.\n\nPadres hará pagos diferidos a Suzuki hasta 2050.\nSeiya Suzuki cobrará dinero diferido de San Diego Padres hasta 2050, cuando tenga 56 años.\nFuente: ESPN.\n\nA-Rod lidera a latinos en votación para Cooperstown.\nCon solo unos pocos votos divulgados, solo un candidato reúne el porcentaje necesario para entrar al Salón de la Fama.\nFuente: ESPN.\n\nVerstappen y Kelly Piquet esperan segundo bebé.\nLa pareja posteó el feliz anuncio en sus redes sociales en una foto con su hija Lily\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Cristiano y Quiñones discutieron por un penal",
+          "link": "https://espndeportes.espn.com/futbol/nota/_/id/17602480/cristiano-ronaldo-julian-quinones-discusion-penal-al-nassr-al-qadisiya",
+          "description": "El portugués y el mexicano intercambiaron argumentos por una decisión arbitral que fue anulada tras la revisión del VAR en el duelo entre Al-Qadisiya y Al-Nassr."
+        },
+        {
+          "source": "ESPN",
+          "title": "Jugadora de Florida dijo fue \"atacada físicamente\"",
+          "link": "https://espndeportes.espn.com/basquetbol/nota/_/id/17605404/florida-jugadora-murray-atacada-fisicamente-companeras",
+          "description": "Moriah Murray, de las Gators, declaró en redes sociales que fue \"atacada físicamente\" durante un incidente involucrando a sus compañeras de equipo."
+        },
+        {
+          "source": "ESPN",
+          "title": "Padres hará pagos diferidos a Suzuki hasta 2050",
+          "link": "https://espndeportes.espn.com/beisbol/nota/_/id/17603260/san-diego-padres-pagos-diferidos-seiya-suzuki-2050",
+          "description": "Seiya Suzuki cobrará dinero diferido de San Diego Padres hasta 2050, cuando tenga 56 años."
+        },
+        {
+          "source": "ESPN",
+          "title": "A-Rod lidera a latinos en votación para Cooperstown",
+          "link": "https://espndeportes.espn.com/beisbol/nota/_/id/17598459/cooperstown-alex-rodriguez-lider-latino-votacion-salon-fama",
+          "description": "Con solo unos pocos votos divulgados, solo un candidato reúne el porcentaje necesario para entrar al Salón de la Fama."
+        },
+        {
+          "source": "ESPN",
+          "title": "Verstappen y Kelly Piquet esperan segundo bebé",
+          "link": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17595623/f1-max-verstappen-kelly-piquet-segundo-bebe-anuncio",
+          "description": "La pareja posteó el feliz anuncio en sus redes sociales en una foto con su hija Lily"
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nMéxico contra las cuerdas con el tercer gol de Estados Unidos.\nLa selección mexicana femenil, al mando del español Pedro López, tiene una misión complicada contra su similar de Estados Unidos.\nFuente: ESPN.\n\nHaaland adelanta al Manchester City antes del descanso.\nLos Cityzens visitan al Brentford con la mira puesta en los tres puntos que les permitan acercarse al Arsenal, líder la liga inglesa.\nFuente: ESPN.\n\nManchester, en riesgo de quedarse sin club de Premier por primera vez en 125 años.\nLas probabilidades del descenso asedian al United por sus resultados y al City por su escándalo financiero, lo que dejaría a la ciudad sin Premier.\nFuente: ESPN.\n\nTodo lo que debes saber de la final del SEC entre Texas y Georgia.\nLos Texas Longhorns y los Georgia Bulldogs definirán al último campeón de la Conferencia del Sureste del college football\nFuente: ESPN.\n\nLas 5 mejores peleas de David Benavídez.\nDavid Benavídez a sus 29 años ha pasado por combates exigentes y de mucho aprendizaje. Aquí los más destacados de su carrera.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "México contra las cuerdas con el tercer gol de Estados Unidos",
+          "link": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401917923/mexico-estados-unidos",
+          "description": "La selección mexicana femenil, al mando del español Pedro López, tiene una misión complicada contra su similar de Estados Unidos."
+        },
+        {
+          "source": "ESPN",
+          "title": "Haaland adelanta al Manchester City antes del descanso",
+          "link": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401879214/manchester-city-brentford",
+          "description": "Los Cityzens visitan al Brentford con la mira puesta en los tres puntos que les permitan acercarse al Arsenal, líder la liga inglesa."
+        },
+        {
+          "source": "ESPN",
+          "title": "Manchester, en riesgo de quedarse sin club de Premier por primera vez en 125 años",
+          "link": "https://espndeportes.espn.com/futbol/inglaterra/nota/_/id/17602665/manchester-united-city-premier-league-peligro-descenso",
+          "description": "Las probabilidades del descenso asedian al United por sus resultados y al City por su escándalo financiero, lo que dejaría a la ciudad sin Premier."
+        },
+        {
+          "source": "ESPN",
+          "title": "Todo lo que debes saber de la final del SEC entre Texas y Georgia",
+          "link": "https://espndeportes.espn.com/futbol-americano/ncaaf/nota/_/id/17604661/ncaa-college-football-texas-vs-georgia-final-sec-previa",
+          "description": "Los Texas Longhorns y los Georgia Bulldogs definirán al último campeón de la Conferencia del Sureste del college football"
+        },
+        {
+          "source": "ESPN",
+          "title": "Las 5 mejores peleas de David Benavídez",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/16641967/5-mejores-peleas-de-david-benavidez",
+          "description": "David Benavídez a sus 29 años ha pasado por combates exigentes y de mucho aprendizaje. Aquí los más destacados de su carrera."
+        }
+      ]
+    }
+  ]
+}

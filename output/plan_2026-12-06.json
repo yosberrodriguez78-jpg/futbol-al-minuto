@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-06",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nPatriots sorprenden y abren el marcador frente a los Bills.\nBuffalo, cuya única derrota de la temporada llegó inesperadamente ante New England, va por un triunfo que le permita acercarse al título divisional.\nFuente: ESPN.\n\nMcLaren pierde 3er lugar de F1 y $10 mdd.\nEsa posición en el campeonato de constructores significaba 10 millones de dólares más en la repartición de ganancias\nFuente: ESPN.\n\nFlamengo hace oferta de una temporada a Jardine.\nEl equipo brasileño la ofreció un año de contrato a Jardine y se adelanta a clubes como Tigres y Toluca que mostraron interés por el estratega.\nFuente: ESPN.\n\nBenavidez no necesita pelear con Canelo, sondeo de ESPN.\nEl 64.8 por ciento de los aficionados encuestados por ESPN Deportes perdería interés en una pelea entre ambos si Benavidez cumple sus planes\nFuente: ESPN.\n\nPedri se une a lista de lesionados de Barcelona.\nEl mediocampista salió de cambio después de entrar de suplente ante Celta y se perderá los próximos tres partidos del Barca.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Patriots sorprenden y abren el marcador frente a los Bills",
+          "link": "https://espndeportes.espn.com/futbol-americano/nfl/juego/_/juegoId/401873105/bills-patriots",
+          "description": "Buffalo, cuya única derrota de la temporada llegó inesperadamente ante New England, va por un triunfo que le permita acercarse al título divisional."
+        },
+        {
+          "source": "ESPN",
+          "title": "McLaren pierde 3er lugar de F1 y $10 mdd",
+          "link": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17609183/f1-mclaren-pierde-3er-lugar-sancion-lando-norris",
+          "description": "Esa posición en el campeonato de constructores significaba 10 millones de dólares más en la repartición de ganancias"
+        },
+        {
+          "source": "ESPN",
+          "title": "Flamengo hace oferta de una temporada a Jardine",
+          "link": "https://espndeportes.espn.com/futbol/brasil/nota/_/id/17606848/andre-jardine-flamengo-oferta-contrato-clubes-mexico",
+          "description": "El equipo brasileño la ofreció un año de contrato a Jardine y se adelanta a clubes como Tigres y Toluca que mostraron interés por el estratega."
+        },
+        {
+          "source": "ESPN",
+          "title": "Benavidez no necesita pelear con Canelo, sondeo de ESPN",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/17608620/david-benavidez-canelo-alvarez-encuesta",
+          "description": "El 64.8 por ciento de los aficionados encuestados por ESPN Deportes perdería interés en una pelea entre ambos si Benavidez cumple sus planes"
+        },
+        {
+          "source": "ESPN",
+          "title": "Pedri se une a lista de lesionados de Barcelona",
+          "link": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17608042/barcelona-pedri-lesionado-lista-jugadores",
+          "description": "El mediocampista salió de cambio después de entrar de suplente ante Celta y se perderá los próximos tres partidos del Barca."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\n¿Qué pasó entre Checo Pérez y George Russell en Abu Dhabi?.\nLos pilotos protagonizaron un momento durante el pesaje tras el GP de Abu Dhabi que llamó la atención de las redes sociales\nFuente: ESPN.\n\nMohamed: Toluca, el lugar donde más feliz fui.\nEl Turco confesó que su etapa más feliz fue con los Diablos Rojos y espera coronar su etapa en la Copa Intercontinental.\nFuente: ESPN.\n\nJoel Huiqui se inspira en Nacho Trelles.\nEl técnico recibió como regalo el libro de Nacho Trelles y lo tomó como inspiración previo al duelo ante Toluca.\nFuente: ESPN.\n\nToluca: ¿Cuándo viaja el resto del plantel a Qatar?.\nAntonio Mohamed y los futbolistas que jueguen la semifinal de Vuelta ya conocen el itinerario para sumarse a sus compañeros en Medio Oriente.\nFuente: ESPN.\n\nMagdon, púgil polaco de BKF, muere tras combate.\nEl peleador polaco de boxeo a puño limpio Janusz Magdon ha fallecido tras desplomarse, al parecer, a consecuencia de un golpe recibido durante un combate.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "¿Qué pasó entre Checo Pérez y George Russell en Abu Dhabi?",
+          "link": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17609112/f1-checo-perez-george-russell-abu-dhabi",
+          "description": "Los pilotos protagonizaron un momento durante el pesaje tras el GP de Abu Dhabi que llamó la atención de las redes sociales"
+        },
+        {
+          "source": "ESPN",
+          "title": "Mohamed: Toluca, el lugar donde más feliz fui",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607481/toluca-antonio-mohamed-el-lugar-mas-feliz-despedida",
+          "description": "El Turco confesó que su etapa más feliz fue con los Diablos Rojos y espera coronar su etapa en la Copa Intercontinental."
+        },
+        {
+          "source": "ESPN",
+          "title": "Joel Huiqui se inspira en Nacho Trelles",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17607454/cruz-azul-joel-huiqui-bicampeonato-ignacio-trelles-libro",
+          "description": "El técnico recibió como regalo el libro de Nacho Trelles y lo tomó como inspiración previo al duelo ante Toluca."
+        },
+        {
+          "source": "ESPN",
+          "title": "Toluca: ¿Cuándo viaja el resto del plantel a Qatar?",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17606994/toluca-cuando-viajan-jugadores-qatar-semifinal-cruz-azul",
+          "description": "Antonio Mohamed y los futbolistas que jueguen la semifinal de Vuelta ya conocen el itinerario para sumarse a sus compañeros en Medio Oriente."
+        },
+        {
+          "source": "ESPN",
+          "title": "Magdon, púgil polaco de BKF, muere tras combate",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/17606849/pugil-polaco-bkf-janusz-magdon-muere-tras-combate",
+          "description": "El peleador polaco de boxeo a puño limpio Janusz Magdon ha fallecido tras desplomarse, al parecer, a consecuencia de un golpe recibido durante un combate."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nTermina la temporada de F1 'A lo Verstappen'; gana en Abu Dhabi.\nEl piloto de Red Bull arrancó otra victoria, esta vez a McLaren, y termina 2026 con épica e ilusión\nFuente: ESPN.\n\nCheco Pérez: \"La carrera ha sido un desastre\".\nAbu Dhabi fue el escenario final de la primera temporada del mexicano con Cadillac\nFuente: ESPN.\n\n¡Locura total! Atlético de Madrid empata en partidazo ante el Betis.\nEn duelo entre el tercero y cuarto de LaLiga, los colchoneros tienen la oportunidad de alcanzar a los merengues en puntos.\nFuente: ESPN.\n\nClaves del empate del Real Madrid vs Athletic en LaLiga.\nEl Real Madrid se vio condicionado por la expulsión de Tchouaméni y apenas empató con el Athletic, por lo que ya está a ocho puntos de desventaja del Barcelona.\nFuente: ESPN.\n\n49ers dominan a Giants por 33-23, se acercan a sellar cupo de playoffs.\nLos Giants necesitaban ganar para continuar en la cima de la NFC Este, pero perdieron el partido al conceder 10 puntos en el último cuarto.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Termina la temporada de F1 'A lo Verstappen'; gana en Abu Dhabi",
+          "link": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17608344/f1-max-verstappen-gana-gp-abu-dhabi",
+          "description": "El piloto de Red Bull arrancó otra victoria, esta vez a McLaren, y termina 2026 con épica e ilusión"
+        },
+        {
+          "source": "ESPN",
+          "title": "Checo Pérez: \"La carrera ha sido un desastre\"",
+          "link": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17608654/checo-perez-abu-dhabi-la-carrera-ha-sido-un-desastre",
+          "description": "Abu Dhabi fue el escenario final de la primera temporada del mexicano con Cadillac"
+        },
+        {
+          "source": "ESPN",
+          "title": "¡Locura total! Atlético de Madrid empata en partidazo ante el Betis",
+          "link": "https://espndeportes.espn.com/futbol/partido/_/juegoId/401882784/real-betis-atletico-madrid",
+          "description": "En duelo entre el tercero y cuarto de LaLiga, los colchoneros tienen la oportunidad de alcanzar a los merengues en puntos."
+        },
+        {
+          "source": "ESPN",
+          "title": "Claves del empate del Real Madrid vs Athletic en LaLiga",
+          "link": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17608650/athletic-club-real-madrid-empate-laliga-2026-claves-jornada-15",
+          "description": "El Real Madrid se vio condicionado por la expulsión de Tchouaméni y apenas empató con el Athletic, por lo que ya está a ocho puntos de desventaja del Barcelona."
+        },
+        {
+          "source": "ESPN",
+          "title": "49ers dominan a Giants por 33-23, se acercan a sellar cupo de playoffs",
+          "link": "https://espndeportes.espn.com/futbol-americano/nfl/juego/_/juegoId/401873095/49ers-giants",
+          "description": "Los Giants necesitaban ganar para continuar en la cima de la NFC Este, pero perdieron el partido al conceder 10 puntos en el último cuarto."
+        }
+      ]
+    }
+  ]
+}

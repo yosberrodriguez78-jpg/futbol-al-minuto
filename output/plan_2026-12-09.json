@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-09",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nNo protests, but no win - Man Utd continue with baby steps.\nManchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.\nFuente: BBC Sport.\n\nLoss to Barca shows how Man City have fallen behind - and they could fall further.\nManchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.\nFuente: BBC Sport.\n\nManchester City say their defence is irrefutable - this is their argument.\nBBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules.\nFuente: BBC Sport.\n\nArsenal midfielder Rice commits to new long-term contract.\nArsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031.\nFuente: BBC Sport.\n\nMan Utd keen on Spurs' Udogie - Wednesday's gossip.\nDestiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "No protests, but no win - Man Utd continue with baby steps",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Manchester City say their defence is irrefutable - this is their argument",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c3ly7pge0e7go?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport looks at Manchester City's arguments as the club prepare to appeal against the Premier League's decision to charge them with breaking more than 100 financial rules."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Arsenal midfielder Rice commits to new long-term contract",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmd71jwdjrnro?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal midfielder Declan Rice signs a new long-term contract which commits him to the club until 2031."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
+          "description": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nPremier League.\nWe examine the 958-page judgement that reveals the details behind Man City's charges.\nFuente: BBC Sport.\n\nWatch: Rangers go top by beating Hibs amid controversy.\nWatch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian.\nFuente: BBC Sport.\n\nNotts County hold off Guiseley fightback to reach FA Cup third round.\nSeventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.\nFuente: BBC Sport.\n\nThe best goals from round two of the FA Cup.\nWatch the best goals from round two of the FA Cup.\nFuente: BBC Sport.\n\nLate Gabriel header rescues point for Arsenal against Spurs.\nGabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Premier League",
+          "link": "https://www.bbc.co.uk/iplayer/episode/m0036dhq?at_medium=RSS&at_campaign=rss",
+          "description": "We examine the 958-page judgement that reveals the details behind Man City's charges."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Watch: Rangers go top by beating Hibs amid controversy",
+          "link": "https://www.bbc.co.uk/sport/videos/c6gm3pg2n80ro?at_medium=RSS&at_campaign=rss",
+          "description": "Watch highlights and analysis on Sportscene as Rangers go back to the top of the Scottish Premiership with a controversial 2-1 win away to Hibernian."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+          "description": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "The best goals from round two of the FA Cup",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+          "description": "Watch the best goals from round two of the FA Cup."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Late Gabriel header rescues point for Arsenal against Spurs",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c32l5g5n952eo?at_medium=RSS&at_campaign=rss",
+          "description": "Gabriel's 74th-minute header from a superb Declan Rice delivery earns Arsenal a draw in the north London derby at Tottenham."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nFootball Daily.\nKelly Cates hosts reaction to Tuesday’s Champions League games.\nFuente: BBC Sport.\n\nGreedy Wrexham take nothing for granted amid upturn.\n\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones.\nFuente: BBC Sport.\n\nCan anyone catch Arsenal in Premier League title race?.\nDanny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.\nFuente: BBC Sport.\n\nAre we finally seeing the best of De Zerbi's Spurs?.\nMatch of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.\nFuente: BBC Sport.\n\nHume penalty earns Sunderland Tyne-Wear derby victory.\nTrai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Football Daily",
+          "link": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+          "description": "Kelly Cates hosts reaction to Tuesday’s Champions League games."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Greedy Wrexham take nothing for granted amid upturn",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
+          "description": "\"Greedy\" Wrexham are taking nothing for granted amid their resurgence in the Championship, according to first team coach David Jones."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Can anyone catch Arsenal in Premier League title race?",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+          "description": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Are we finally seeing the best of De Zerbi's Spurs?",
+          "link": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Hume penalty earns Sunderland Tyne-Wear derby victory",
+          "link": "https://www.bbc.co.uk/sport/football/videos/crp3ezew13xko?at_medium=RSS&at_campaign=rss",
+          "description": "Trai Hume's first-half penalty gives Sunderland a 1-0 win over Newcastle United in a dramatic Tyne-Wear derby."
+        }
+      ]
+    }
+  ]
+}

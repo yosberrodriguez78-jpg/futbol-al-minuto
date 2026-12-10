@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-10",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\n'King of Europe' - Mbappe stars under 'classic Mourinho'.\nArsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.\nFuente: BBC Sport.\n\nArsenal equal unwanted 63-year record as winless run goes on.\nArsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?\nFuente: BBC Sport.\n\nHow Liverpool's comeback kings were dethroned.\nLiverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.\nFuente: BBC Sport.\n\nReal Madrid beat Arsenal in six-goal Champions League thriller.\nReal Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.\nFuente: BBC Sport.\n\nLiverpool stunned as Porto fight back to win at Anfield.\nPorto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "How Liverpool's comeback kings were dethroned",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+          "description": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+          "description": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Liverpool stunned as Porto fight back to win at Anfield",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+          "description": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nNorwich City boss Clement diagnosed with cancer.\nNorwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"extended period of medical leave\" from the Championship club.\nFuente: BBC Sport.\n\nArsenal end pursuit of Vinicius Jr - Thursday gossip.\nArsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.\nFuente: BBC Sport.\n\nOne in five women unpaid at recent international tournaments.\nOne in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union.\nFuente: BBC Sport.\n\nAlessia Russo receives MBE alongside Lionesses.\nMaidstone-born Alessia Russo is made an MBE for her services to football.\nFuente: BBC Sport.\n\nBarcelona strike late to beat Manchester City.\nRaphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins from six in the league phase of the Champions League.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Norwich City boss Clement diagnosed with cancer",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cm8x0wn0pp0qo?at_medium=RSS&at_campaign=rss",
+          "description": "Norwich City head coach Philippe Clement announces he has been diagnosed with pancreatic cancer and he will have an \"extended period of medical leave\" from the Championship club."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+          "description": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "One in five women unpaid at recent international tournaments",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmkgdp49n9k4o?at_medium=RSS&at_campaign=rss",
+          "description": "One in five female players at recent international tournaments received no payment while fewer than half had medical screenings, according to a report by the global footballers' union."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Alessia Russo receives MBE alongside Lionesses",
+          "link": "https://www.bbc.co.uk/news/articles/c60742y4ye4ro?at_medium=RSS&at_campaign=rss",
+          "description": "Maidstone-born Alessia Russo is made an MBE for her services to football."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Barcelona strike late to beat Manchester City",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
+          "description": "Raphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins from six in the league phase of the Champions League."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nVilla fall short of impressive win as PSG snatch late draw.\nAston Villa fall just short of a memorable win as Paris St-Germain score an 88th minute equaliser to snatch a 1-1 draw at Villa Park to maintain their unbeaten record in the league phase of the Champions League.\nFuente: BBC Sport.\n\nMan Utd hang on for stuttering draw against Leipzig.\nManchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League.\nFuente: BBC Sport.\n\nBeier scores stoppage-time winner as Dortmund beat Inter.\nMaximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League.\nFuente: BBC Sport.\n\nHow 'ruthless' Real Madrid were able to beat Arsenal.\nMatch of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory.\nFuente: BBC Sport.\n\nEx-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'.\nFormer Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Villa fall short of impressive win as PSG snatch late draw",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
+          "description": "Aston Villa fall just short of a memorable win as Paris St-Germain score an 88th minute equaliser to snatch a 1-1 draw at Villa Park to maintain their unbeaten record in the league phase of the Champions League."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Man Utd hang on for stuttering draw against Leipzig",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+          "description": "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day Champions League analysts Nedum Onuoha, Stephen Warnock and Rory Smith analyse Real Madrid's 4-2 win over Arsenal and the role that Kylian Mbappe played in the victory."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Ex-Villa keeper Martinez says Birmingham is 'ugly' and like a 'cemetery'",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cqj3kpp0p32ko?at_medium=RSS&at_campaign=rss",
+          "description": "Former Aston Villa goalkeeper Emi Martinez describes Birmingham as a \"cemetery\" as he compares the city to London."
+        }
+      ]
+    }
+  ]
+}

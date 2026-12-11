@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-11",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nCruz Azul vence a Chivas con chilena de Nicolás Ibáñez en la ida de la Final.\nLa Máquina ganó 2-1 la ida en el Estadio Banorte con goles de Gabriel Fernández y Nicolás Ibáñez; José Castillo anotó por Guadalajara\nFuente: ESPN.\n\nNico Ibáñez se suma a los golazos en finales de torneos cortos; los recordamos.\nLa espectacular chilena del delantero de Cruz Azul ante Chivas revive el recuerdo de las grandes anotaciones en series por el campeonato\nFuente: ESPN.\n\nNets traspasan a Porter Jr. y Terance Mann a Pelicans.\nNets traspasaronn a Michael Porter Jr., Terance Mann, 2 selecciones de primera ronda y 2 de segunda ronda a Pelicans a cambio de Trey Murphy y Jordan Poole\nFuente: ESPN.\n\nHijo de Wade, imputado por intento de asesinato.\nZaire Wade, hijo de la exestrella de la NBA Dwyane Wade, fue acusado de intento de asesinato en relación con un altercado donde estuvo involucrada su novia.\nFuente: ESPN.\n\nInter Miami negocia renovación de Luis Suárez.\nEl delantero uruguayo, de 39 años, terminó su contrato tras una temporada en la que registró 17 goles y 12 asistencias en la MLS\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Cruz Azul vence a Chivas con chilena de Nicolás Ibáñez en la ida de la Final",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17626893/cruz-azul-chivas-final-ida-2026-chilena-nicolas-ibanez",
+          "description": "La Máquina ganó 2-1 la ida en el Estadio Banorte con goles de Gabriel Fernández y Nicolás Ibáñez; José Castillo anotó por Guadalajara"
+        },
+        {
+          "source": "ESPN",
+          "title": "Nico Ibáñez se suma a los golazos en finales de torneos cortos; los recordamos",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17626880/cruz-azul-nico-ibanez-golazo-chilena-mejores-goles-finales-liga-mx",
+          "description": "La espectacular chilena del delantero de Cruz Azul ante Chivas revive el recuerdo de las grandes anotaciones en series por el campeonato"
+        },
+        {
+          "source": "ESPN",
+          "title": "Nets traspasan a Porter Jr. y Terance Mann a Pelicans",
+          "link": "https://espndeportes.espn.com/basquetbol/nota/_/id/17626950/nets-michael-porter-jr-terance-mann-pelicans",
+          "description": "Nets traspasaronn a Michael Porter Jr., Terance Mann, 2 selecciones de primera ronda y 2 de segunda ronda a Pelicans a cambio de Trey Murphy y Jordan Poole"
+        },
+        {
+          "source": "ESPN",
+          "title": "Hijo de Wade, imputado por intento de asesinato",
+          "link": "https://espndeportes.espn.com/basquetbol/nota/_/id/17626699/hijo-dwyane-wade-intento-de-asesinato-crueldad-animal",
+          "description": "Zaire Wade, hijo de la exestrella de la NBA Dwyane Wade, fue acusado de intento de asesinato en relación con un altercado donde estuvo involucrada su novia."
+        },
+        {
+          "source": "ESPN",
+          "title": "Inter Miami negocia renovación de Luis Suárez",
+          "link": "https://espndeportes.espn.com/futbol/nota/_/id/17626660/inter-miami-luis-suarez-renovacion-2027",
+          "description": "El delantero uruguayo, de 39 años, terminó su contrato tras una temporada en la que registró 17 goles y 12 asistencias en la MLS"
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\n'Canelo' y Alalshikh preparan sorpresa para el 2027.\nEn un video publicado en redes sociales, el promotor Turki Alalshikh, aparece al lado del jalisciense y asegura \"estamos preparando una sorpresa al lado de Canelo\".\nFuente: ESPN.\n\nMbappé supera récord de Messi y Cristiano.\nCon su doblete contra el Arsenal, Mbappé ya suma 78 goles en Liga de Campeones con tan sólo 27 años.\nFuente: ESPN.\n\nQué dejó la primera reunión de MLB y el Sindicato.\nMLB y MLBPA se reunieron el jueves por primera vez desde el cierre patronal. No hubo avances en el tope salarial ni la reducción de juegos de temporada regular.\nFuente: ESPN.\n\nRyan vs. Teófimo: febrero 6, en Las Vegas.\nLópez y García chocarán en Las Vegas, aunque todavía no se ha confirmado si ambos títulos estarán en juego\nFuente: ESPN.\n\nTodas las muestras de apoyo a Ditta en el Banorte, tras la muerte de su padre.\nEl defensor vivió un emotivo momento cuando salió a calentar, los aficionados corearon su nombre y sus compañeros hicieron una oración.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "'Canelo' y Alalshikh preparan sorpresa para el 2027",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/17625887/canelo-prepara-sorpresa-alalshikh",
+          "description": "En un video publicado en redes sociales, el promotor Turki Alalshikh, aparece al lado del jalisciense y asegura \"estamos preparando una sorpresa al lado de Canelo\"."
+        },
+        {
+          "source": "ESPN",
+          "title": "Mbappé supera récord de Messi y Cristiano",
+          "link": "https://espndeportes.espn.com/futbol/champions-league/nota/_/id/17623148/kylian-mbappe-supera-record-messi-cristiano-champions",
+          "description": "Con su doblete contra el Arsenal, Mbappé ya suma 78 goles en Liga de Campeones con tan sólo 27 años."
+        },
+        {
+          "source": "ESPN",
+          "title": "Qué dejó la primera reunión de MLB y el Sindicato",
+          "link": "https://espndeportes.espn.com/beisbol/nota/_/id/17625672/mlb-mlbpa-primera-reunion-cba-paro-patronal-2026",
+          "description": "MLB y MLBPA se reunieron el jueves por primera vez desde el cierre patronal. No hubo avances en el tope salarial ni la reducción de juegos de temporada regular."
+        },
+        {
+          "source": "ESPN",
+          "title": "Ryan vs. Teófimo: febrero 6, en Las Vegas",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/17625292/ryan-garcia-vs-teofimo-lopez-pelea-confirmada",
+          "description": "López y García chocarán en Las Vegas, aunque todavía no se ha confirmado si ambos títulos estarán en juego"
+        },
+        {
+          "source": "ESPN",
+          "title": "Todas las muestras de apoyo a Ditta en el Banorte, tras la muerte de su padre",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17626358/willer-ditta-asi-vivio-apoyo-de-la-aficion-cruz-azul",
+          "description": "El defensor vivió un emotivo momento cuando salió a calentar, los aficionados corearon su nombre y sus compañeros hicieron una oración."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nFallece padre de Ditta previo a la Final de Ida.\nEl defensa colombiano decidirá si formará parte de la plantilla de Cruz Azul en el partido de ida de la Final ante Chivas\nFuente: ESPN.\n\nDefensiva de Vikings contienen a los Pats en Foxborough.\nMinnesota salió de New England con una victoria que los mantiene en la apretada carrera por los playoffs.\nFuente: ESPN.\n\nTyson Fury supera por 18 libras a Joshua y rechaza su saludo.\nEl 'Gypsy King' registró 270 libras y calentó el último cara a cara previo al combate por el título mundial de peso pesado de la AMB\nFuente: ESPN.\n\nTyson Fury vs Anthony Joshua: pronósticos de expertos y celebridades.\nBoxeadores, entrenadores, analistas y figuras del espectáculo eligen a su favorito y explican las claves del esperado combate\nFuente: ESPN.\n\n76ers tropiezan en casa ante Pistons.\nPese a la ausencua de Cade Cunningham, Detroit dominó de inicio a fin a Sixers.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Fallece padre de Ditta previo a la Final de Ida",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17625568/willer-ditta-fallece-padre-final-cruz-azul-chivas",
+          "description": "El defensa colombiano decidirá si formará parte de la plantilla de Cruz Azul en el partido de ida de la Final ante Chivas"
+        },
+        {
+          "source": "ESPN",
+          "title": "Defensiva de Vikings contienen a los Pats en Foxborough",
+          "link": "https://espndeportes.espn.com/futbol-americano/nfl/juego/_/juegoId/401873109/vikings-patriots",
+          "description": "Minnesota salió de New England con una victoria que los mantiene en la apretada carrera por los playoffs."
+        },
+        {
+          "source": "ESPN",
+          "title": "Tyson Fury supera por 18 libras a Joshua y rechaza su saludo",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/17625262/tyson-fury-anthony-joshua-pesaje-rechaza-saludo",
+          "description": "El 'Gypsy King' registró 270 libras y calentó el último cara a cara previo al combate por el título mundial de peso pesado de la AMB"
+        },
+        {
+          "source": "ESPN",
+          "title": "Tyson Fury vs Anthony Joshua: pronósticos de expertos y celebridades",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/17625444/tyson-fury-vs-anthony-joshua-pronosticos-expertos",
+          "description": "Boxeadores, entrenadores, analistas y figuras del espectáculo eligen a su favorito y explican las claves del esperado combate"
+        },
+        {
+          "source": "ESPN",
+          "title": "76ers tropiezan en casa ante Pistons",
+          "link": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401938680/pistons-76ers",
+          "description": "Pese a la ausencua de Cade Cunningham, Detroit dominó de inicio a fin a Sixers."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-12",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nEngland to face Colombia and Denmark - full World Cup draw & Lionesses' route to final.\nEngland are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.\nFuente: BBC Sport.\n\nRosenior, a Paris derby and the Ligue 1 title race.\nLiam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title.\nFuente: BBC Sport.\n\nFormer France and Spurs keeper Lloris retires at 39.\nFormer France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39.\nFuente: BBC Sport.\n\nBurnham releases list of 54 events showing dealings with Manchester City.\nThe prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".\nFuente: BBC Sport.\n\nParkinson criticises referee in Wrexham loss by Bolton.\nPhil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "England to face Colombia and Denmark - full World Cup draw & Lionesses' route to final",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+          "description": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Rosenior, a Paris derby and the Ligue 1 title race",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c90k62lerp8ko?at_medium=RSS&at_campaign=rss",
+          "description": "Liam Rosenior takes his Paris FC side across the road to rivals PSG on Saturday with both sides having eyes on the Ligue 1 title."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Former France and Spurs keeper Lloris retires at 39",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cq9vw4n2g01po?at_medium=RSS&at_campaign=rss",
+          "description": "Former France and Tottenham goalkeeper Hugo Lloris announces his retirement from playing aged 39."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+          "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+          "description": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Parkinson criticises referee in Wrexham loss by Bolton",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
+          "description": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nHow quiet man Morrison put the boing back in the Baggies.\nWhat are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.\nFuente: BBC Sport.\n\nCoventry to file report over Man Utd delay.\nCoventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United.\nFuente: BBC Sport.\n\nFox loses World Cup rights amid Netflix deal reports.\nUS broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix.\nFuente: BBC Sport.\n\nSutton's predictions v The Twang frontman Phil Etheridge.\nBBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures.\nFuente: BBC Sport.\n\nMan Utd in 'a race to believe' - Pochettino.\nManchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "How quiet man Morrison put the boing back in the Baggies",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+          "description": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Coventry to file report over Man Utd delay",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmn80q0dw93lo?at_medium=RSS&at_campaign=rss",
+          "description": "Coventry intend to submit a report to the Premier League over the delayed kick-off in last Saturday's match against Manchester United."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Fox loses World Cup rights amid Netflix deal reports",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cw30g4lge94lo?at_medium=RSS&at_campaign=rss",
+          "description": "US broadcaster Fox loses the rights to show the next two men's World Cups amid reports Fifa agrees a deal with streaming service Netflix."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Sutton's predictions v The Twang frontman Phil Etheridge",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvyp91vwwo?at_medium=RSS&at_campaign=rss",
+          "description": "BBC Sport football expert Chris Sutton takes on The Twang frontman Phil Etheridge, plus the BBC readers and AI, with his predictions for this weekend's Premier League fixtures."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Man Utd in 'a race to believe' - Pochettino",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmly797zdpy9o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United head coach Mauricio Pochettino says he needs results to make his players believe in his methods."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nMan City & Liverpool eye Kayode - Saturday's gossip.\nBrentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more.\nFuente: BBC Sport.\n\n207? 77? 42? Calculating how many points Man City could be deducted.\nWhat kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?\nFuente: BBC Sport.\n\nBBC Women's Football Weekly.\nEllen White and Ben Haines react to the Brazil 2027 World Cup draw!\nFuente: BBC Sport.\n\nMan City auditor investigated by finance regulator.\nThe auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.\nFuente: BBC Sport.\n\nClubs reminded kicking spare balls will be punished.\nThe Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Man City & Liverpool eye Kayode - Saturday's gossip",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwly4e4zn48yo?at_medium=RSS&at_campaign=rss",
+          "description": "Brentford defender Michael Kayode a target for Liverpool and Manchester City, Barcelona are getting cold feet over a move for City striker Erling Haaland, Newcastle ready to offload forward Yoane Wissa, plus more."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "207? 77? 42? Calculating how many points Man City could be deducted",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cw7725yz0pvzo?at_medium=RSS&at_campaign=rss",
+          "description": "What kind of punishment could Man City face if their appeal against breaches of profit and sustainability rules fails?"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "BBC Women's Football Weekly",
+          "link": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+          "description": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Man City auditor investigated by finance regulator",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+          "description": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Clubs reminded kicking spare balls will be punished",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+          "description": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones."
+        }
+      ]
+    }
+  ]
+}

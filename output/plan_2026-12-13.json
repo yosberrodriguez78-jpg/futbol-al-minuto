@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-13",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\n¿Cuántos partidos necesitaron los técnicos bicampeones?.\nDe Hugo Sánchez a André Jardine, estos son los partidos que necesitaron para ser bicampeones de Liga MX. Joel Huiqui busca superar sus marcas con Cruz Azul\nFuente: ESPN.\n\n¿Cómo le va a Chivas cuando pierde la ida en la Final?.\nSerá la tercera ocasión que Chivas llega al segundo partido de una Final con desventaja, con una remontada exitosa y otra fallida en sus antecedentes.\nFuente: ESPN.\n\nNCAA: Jeremiah Smith es el ganador del Trofeo Heisman 2026.\nEl receptor de Ohio State superó a Devon Dampier, Gio Lopez y Darian Mensah para recibir el premio más importante del fútbol americano colegial.\nFuente: ESPN.\n\nKarim López no jugaría en México vs. Capitanes.\nEntrenador de Memphis Grizzlies, Thomas Iisalo, dijo que novato mexicano estaría fuera \"un rato\" tras lesionarse con Hustle, filial de NBA G League.\nFuente: ESPN.\n\nRaúl logra su primer triunfo con el Oviedo.\nFue hasta el quinto partido que Raúl González logró su primer triunfo como entrenador del Oviedo.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "¿Cuántos partidos necesitaron los técnicos bicampeones?",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17633616/cruz-azul-tecnicos-bicampeones-liga-mx-partidos-dirigidos",
+          "description": "De Hugo Sánchez a André Jardine, estos son los partidos que necesitaron para ser bicampeones de Liga MX. Joel Huiqui busca superar sus marcas con Cruz Azul"
+        },
+        {
+          "source": "ESPN",
+          "title": "¿Cómo le va a Chivas cuando pierde la ida en la Final?",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17630187/chivas-historial-resultados-finales-liga-mx-derrota-ida",
+          "description": "Será la tercera ocasión que Chivas llega al segundo partido de una Final con desventaja, con una remontada exitosa y otra fallida en sus antecedentes."
+        },
+        {
+          "source": "ESPN",
+          "title": "NCAA: Jeremiah Smith es el ganador del Trofeo Heisman 2026",
+          "link": "https://espndeportes.espn.com/futbol-americano/ncaaf/nota/_/id/17634137/trofeo-heisman-jeremiah-smith-wr-ohio-state-ganador",
+          "description": "El receptor de Ohio State superó a Devon Dampier, Gio Lopez y Darian Mensah para recibir el premio más importante del fútbol americano colegial."
+        },
+        {
+          "source": "ESPN",
+          "title": "Karim López no jugaría en México vs. Capitanes",
+          "link": "https://espndeportes.espn.com/basquetbol/nota/_/id/17634013/nba-grizzlies-karim-lopez-no-jugaria-mexico-capitanes",
+          "description": "Entrenador de Memphis Grizzlies, Thomas Iisalo, dijo que novato mexicano estaría fuera \"un rato\" tras lesionarse con Hustle, filial de NBA G League."
+        },
+        {
+          "source": "ESPN",
+          "title": "Raúl logra su primer triunfo con el Oviedo",
+          "link": "https://espndeportes.espn.com/futbol/espana/nota/_/id/17633379/oviedo-vs-real-sociedad-b-primer-triunfo-raul",
+          "description": "Fue hasta el quinto partido que Raúl González logró su primer triunfo como entrenador del Oviedo."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nCamberos se perderá la Final con Chivas.\nCamberos salió de cambio en la ida ante Cruz Azul tras quedar noqueado, luego de un choque con Omar Campos.\nFuente: ESPN.\n\nAmérica: Fallece el doctor Alfonso Díaz.\n\"Un hombre que dedicó su vida a cuidar de generaciones de futbolistas\", posteó América sobre Díaz en sus redes sociales.\nFuente: ESPN.\n\nKyrie Irving presenta fractura en un pulgar.\nEl base estrella de Dallas se lastimó el dedo en el partido ante Portland y, según el equipo, no requiere cirugía.\nFuente: ESPN.\n\nAlcaraz se convierte en profesor en Costa Rica.\nEl siete veces campeón de Grand Slam disfrutó de las playas guanacastecas y asumió un particular desafío lejos de las exigencias del circuito profesional\nFuente: ESPN.\n\nBox: Trump firma nueva Ley Muhammad Ali.\nLa legislación entrará en vigor en agosto de 2027 e incluye ingresos mínimos garantizados y nuevas estructuras de promoción\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Camberos se perderá la Final con Chivas",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17632472/hugo-camberos-baja-chivas-final-protocolo-conmocion",
+          "description": "Camberos salió de cambio en la ida ante Cruz Azul tras quedar noqueado, luego de un choque con Omar Campos."
+        },
+        {
+          "source": "ESPN",
+          "title": "América: Fallece el doctor Alfonso Díaz",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17632309/america-anuncia-fallecimiento-doctor-alfonso-diaz",
+          "description": "\"Un hombre que dedicó su vida a cuidar de generaciones de futbolistas\", posteó América sobre Díaz en sus redes sociales."
+        },
+        {
+          "source": "ESPN",
+          "title": "Kyrie Irving presenta fractura en un pulgar",
+          "link": "https://espndeportes.espn.com/basquetbol/nota/_/id/17632836/kyrie-irving-mavericks-fractura-pulgar-nba",
+          "description": "El base estrella de Dallas se lastimó el dedo en el partido ante Portland y, según el equipo, no requiere cirugía."
+        },
+        {
+          "source": "ESPN",
+          "title": "Alcaraz se convierte en profesor en Costa Rica",
+          "link": "https://espndeportes.espn.com/futbol/costa-rica/nota/_/id/17632258/carlos-alcaraz-vacaciones-costarica",
+          "description": "El siete veces campeón de Grand Slam disfrutó de las playas guanacastecas y asumió un particular desafío lejos de las exigencias del circuito profesional"
+        },
+        {
+          "source": "ESPN",
+          "title": "Box: Trump firma nueva Ley Muhammad Ali",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/17629825/donald-trump-firma-ley-muhammad-ali-boxeo",
+          "description": "La legislación entrará en vigor en agosto de 2027 e incluye ingresos mínimos garantizados y nuevas estructuras de promoción"
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nSin brillo y entre abucheos, Joshua derrota a Fury.\nAnthony Joshua superó por decisión mayoritaria a Tyson Fury y ganó el vacante título 'súper' de peso pesado de la AMB.\nFuente: ESPN.\n\n¡Celtics conquista su primer título en NBA Cup!.\nBoston Celtics obtiene la NBA Cup y frustra segundo intento seguido de Wemby y Spurs de conquistarla.\nFuente: ESPN.\n\nLiga Femenil: Así se ve la final del Apertura 2026.\nRayadas se impuso a las Chivas en la vuelta y espera a la ganadora de Pumas-América en la Final.\nFuente: ESPN.\n\nLiga Femenil: Rayadas elimina a Chivas y avanza a la Final.\nMonterrey aprovechó la localía para derrotar en casa a Guadalajara y ahora espera a la ganadora de la serie América vs Pumas.\nFuente: ESPN.\n\nMagic sorprende y propina 3er tropiezo seguido a 76ers.\nCon una defensa sólida de principio a fin, Orlando derrotó a Philadelphia, para alargar a tres su peor racha de derrotas en la temporada.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Sin brillo y entre abucheos, Joshua derrota a Fury",
+          "link": "https://espndeportes.espn.com/boxeo/nota/_/id/17630522/anthony-joshua-vs-tyson-fury-resultado-peso-pesado",
+          "description": "Anthony Joshua superó por decisión mayoritaria a Tyson Fury y ganó el vacante título 'súper' de peso pesado de la AMB."
+        },
+        {
+          "source": "ESPN",
+          "title": "¡Celtics conquista su primer título en NBA Cup!",
+          "link": "https://espndeportes.espn.com/basquetbol/nota/_/id/17630763/nba-cup-2026-celtics-conquista-primer-titulo-ante-spurs",
+          "description": "Boston Celtics obtiene la NBA Cup y frustra segundo intento seguido de Wemby y Spurs de conquistarla."
+        },
+        {
+          "source": "ESPN",
+          "title": "Liga Femenil: Así se ve la final del Apertura 2026",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17621071/liga-femenil-final-horarios-fechas-apertura-2026",
+          "description": "Rayadas se impuso a las Chivas en la vuelta y espera a la ganadora de Pumas-América en la Final."
+        },
+        {
+          "source": "ESPN",
+          "title": "Liga Femenil: Rayadas elimina a Chivas y avanza a la Final",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17634577/liga-femenil-rayadas-vs-chivas-resultado-semifinal",
+          "description": "Monterrey aprovechó la localía para derrotar en casa a Guadalajara y ahora espera a la ganadora de la serie América vs Pumas."
+        },
+        {
+          "source": "ESPN",
+          "title": "Magic sorprende y propina 3er tropiezo seguido a 76ers",
+          "link": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910092/magic-76ers",
+          "description": "Con una defensa sólida de principio a fin, Orlando derrotó a Philadelphia, para alargar a tres su peor racha de derrotas en la temporada."
+        }
+      ]
+    }
+  ]
+}

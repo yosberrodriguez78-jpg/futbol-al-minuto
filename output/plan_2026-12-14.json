@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-14",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nDefensive shambles and missed chances - Man Utd survival in serious doubt.\nManchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.\nFuente: BBC Sport.\n\nKane wins BBC Sports Personality of the Year 2026.\nEngland captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.\nFuente: BBC Sport.\n\n'Inconsistent but electric' - why future looks bright for Emery's new Villa.\nMatch of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.\nFuente: BBC Sport.\n\nWho 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd.\nCrystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings\nFuente: BBC Sport.\n\nTitle feels like a formality for Arsenal side yet to hit top gear.\nWhy does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Kane wins BBC Sports Personality of the Year 2026",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+          "description": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+          "description": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
+          "description": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings"
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Title feels like a formality for Arsenal side yet to hit top gear",
+          "link": "https://www.bbc.co.uk/sport/football/articles/cmqlqwd3lp3go?at_medium=RSS&at_campaign=rss",
+          "description": "Why does Arsenal's Premier League title defence increasingly feel like a formality, despite the Gunners failing to hit top gear so far?"
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nResilient Rangers end trophy famine - now they hope feast will follow.\nIt wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English.\nFuente: BBC Sport.\n\nChawinga voted BBC Women's Footballer of the Year.\nKansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026.\nFuente: BBC Sport.\n\nBayern want Spurs winger Moore - Monday's gossip.\nBayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for sale and Liverpool rule out a potential January exit for Ryan Gravenberch.\nFuente: BBC Sport.\n\nMan Utd stay in relegation zone after defeat by bottom side Palace.\nManchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace.\nFuente: BBC Sport.\n\nArsenal thrash Bournemouth to extend lead at top of table.\nMartin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Resilient Rangers end trophy famine - now they hope feast will follow",
+          "link": "https://www.bbc.co.uk/sport/football/articles/c6n0l714y2evo?at_medium=RSS&at_campaign=rss",
+          "description": "It wasn't easy, but Rangers ended their three-year trophy drought by showing their personality, writes Tom English."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Chawinga voted BBC Women's Footballer of the Year",
+          "link": "https://www.bbc.co.uk/sport/articles/cqvg20mv2l7vo?at_medium=RSS&at_campaign=rss",
+          "description": "Kansas City Current and Malawi forward Temwa Chawinga is voted BBC World Service Women's Footballer of the Year 2026."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Bayern want Spurs winger Moore - Monday's gossip",
+          "link": "https://www.bbc.co.uk/sport/football/articles/crz9dzgp1419o?at_medium=RSS&at_campaign=rss",
+          "description": "Bayern Munich are planning a move for Tottenham Hotspur's Mikey Moore, Real Madrid's Trent Alexander-Arnold is not for sale and Liverpool rule out a potential January exit for Ryan Gravenberch."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+          "description": "Manchester United remain in the Premier League relegation zone after Jean-Philippe Mateta's double secures a priceless victory for bottom club Crystal Palace."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Arsenal thrash Bournemouth to extend lead at top of table",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
+          "description": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium."
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nJackson hits hat-trick as Aston Villa demolish Coventry.\nNicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.\nFuente: BBC Sport.\n\nBrighton end winless run with victory against Everton.\nPascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.\nFuente: BBC Sport.\n\nO'Nien gets first Premier League goal as Sunderland draw with Forest.\nCentre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.\nFuente: BBC Sport.\n\nKane is crowned BBC's Sports Personality of the Year.\nEngland captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.\nFuente: BBC Sport.\n\n'They're in a relegation fight' - Rooney's warning to Man Utd.\nFormer Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".\nFuente: BBC Sport.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "BBC Sport",
+          "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
+          "description": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Brighton end winless run with victory against Everton",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
+          "description": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
+          "link": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
+          "description": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "Kane is crowned BBC's Sports Personality of the Year",
+          "link": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+          "description": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third."
+        },
+        {
+          "source": "BBC Sport",
+          "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+          "link": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
+          "description": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\"."
+        }
+      ]
+    }
+  ]
+}

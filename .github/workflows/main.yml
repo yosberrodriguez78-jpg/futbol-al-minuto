@@ -7,11 +7,12 @@ on:
     - cron: "0 14 * * *"
 
 permissions:
-  contents: write
+  contents: read
 
 jobs:
   crear-plan:
     runs-on: ubuntu-latest
+
     steps:
       - name: Descargar repositorio
         uses: actions/checkout@v4
@@ -24,20 +25,12 @@ jobs:
       - name: Instalar dependencias
         run: |
           pip install gTTS Pillow "moviepy<2" requests edge-tts
+
       - name: Crear plan diario
         run: python daily_digest.py
 
       - name: Generar videos
         run: python video_generator.py
-
-      - name: Guardar plan generado
-        run: |
-         git config user.name "github-actions[bot]"
-         git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-         git add output/
-         git diff --cached --quiet || git commit -m "Actualizar plan diario"
-         git pull --rebase origin main
-         git push
 
       - name: Descargar videos generados
         uses: actions/upload-artifact@v4

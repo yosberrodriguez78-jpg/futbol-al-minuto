@@ -1,0 +1,118 @@
+{
+  "project": "Fútbol al Minuto",
+  "date": "2026-12-15",
+  "news_count": 15,
+  "videos": [
+    {
+      "video": 1,
+      "title": "Resumen del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nResumen del fútbol.\n\nCruz Azul y las claves del bicampeonato en Liga MX.\nLa Máquina ganó dos títulos consecutivos después de 46 años, gracias a la continuidad de un proyecto que se volvió ganador con Joel Huiqui.\nFuente: ESPN.\n\nCruz Azul: ¿Por qué Ebere es tricampeón?.\nEl futbolista nigeriano cerró 2025 como campeón en Uruguay; para 2026 firmó con Cruz Azul para lograr el bicampeonato.\nFuente: ESPN.\n\nSenado mexicano congela iniciativa para ascenso.\nLa propuesta respaldada por 30 senadores para reinstaurar el mérito deportivo en el futbol mexicano quedó sin dictaminar tras concluir el periodo de sesiones de 2026.\nFuente: ESPN.\n\nCasa de Duke acogería Final NBA Cup '27, fuente.\nEl Cameron Indoor, de la Universidad de Duke, es favorito inicial para albergar la Final de la NBA Cup de 2027, según fuentes.\nFuente: ESPN.\n\nUruguay y Guatemala, deseos cumplidos de Rafa Márquez.\nLa Selección Mexicana disputará amistosos fuera de Fecha FIFA ante Uruguay y Guatemala con futbolistas de la Liga MX para que Rafael Márquez prepare el Final Four de la Liga de Naciones de la Concacaf.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Cruz Azul y las claves del bicampeonato en Liga MX",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17640612/cruz-azul-bicampeon-claves-liga-mx-joel-huiqui",
+          "description": "La Máquina ganó dos títulos consecutivos después de 46 años, gracias a la continuidad de un proyecto que se volvió ganador con Joel Huiqui."
+        },
+        {
+          "source": "ESPN",
+          "title": "Cruz Azul: ¿Por qué Ebere es tricampeón?",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17641760/cruz-azul-bicampeon-christian-ebere-tricampeon-uruguay",
+          "description": "El futbolista nigeriano cerró 2025 como campeón en Uruguay; para 2026 firmó con Cruz Azul para lograr el bicampeonato."
+        },
+        {
+          "source": "ESPN",
+          "title": "Senado mexicano congela iniciativa para ascenso",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17642031/ascenso-descenso-liga-mx-iniciativa-senado-congelada-2026",
+          "description": "La propuesta respaldada por 30 senadores para reinstaurar el mérito deportivo en el futbol mexicano quedó sin dictaminar tras concluir el periodo de sesiones de 2026."
+        },
+        {
+          "source": "ESPN",
+          "title": "Casa de Duke acogería Final NBA Cup '27, fuente",
+          "link": "https://espndeportes.espn.com/basquetbol/nota/_/id/17642059/nba-cup-2027-cameron-indoor-duke-acogeria-final",
+          "description": "El Cameron Indoor, de la Universidad de Duke, es favorito inicial para albergar la Final de la NBA Cup de 2027, según fuentes."
+        },
+        {
+          "source": "ESPN",
+          "title": "Uruguay y Guatemala, deseos cumplidos de Rafa Márquez",
+          "link": "https://espndeportes.espn.com/futbol/mundial/nota/_/id/17641649/mexico-amistosos-uruguay-guatemala-rafael-marquez-final-four-concacaf",
+          "description": "La Selección Mexicana disputará amistosos fuera de Fecha FIFA ante Uruguay y Guatemala con futbolistas de la Liga MX para que Rafael Márquez prepare el Final Four de la Liga de Naciones de la Concacaf."
+        }
+      ]
+    },
+    {
+      "video": 2,
+      "title": "Actualidad internacional",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nActualidad internacional.\n\nNFL suspende un partido al safety de Lions, Chuck Clark.\nClark apeló la suspensión. De no prosperar la apelación, se perderá el partido del domingo por la noche contra los Vikings\nFuente: ESPN.\n\nGolden Boy: Barcelona y Real Madrid protagonizan gala.\nPau Cubarsí y Felicia Schröder fueron elegidos los mejores futbolistas menores de 21 años en la ceremonia celebrada en Turín\nFuente: ESPN.\n\nF1: Fred Vasseur renuncia como jefe de Ferrari.\nBenedetto Vigna asumirá de manera interina la dirección de la escudería mientras Ferrari busca al sustituto de Vasseur.\nFuente: ESPN.\n\nFIFA vendió millón de entradas para Mundial 2027.\nLa FIFA alcanzó la venta de un millón de entradas para el Mundial de fútbol femenino Brasil 2027 tras dos ofertas, la última lanzada este lunes.\nFuente: ESPN.\n\nF1: Critican a Kimi por saludar a primera ministra de Italia.\nEl campeón de la Fórmula 1 envió un saludo a Giorgia Meloni y los jóvenes reunidos en un evento político\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "NFL suspende un partido al safety de Lions, Chuck Clark",
+          "link": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17641315/nfl-lions-chuck-clark-suspendido-un-juego-sin-sueldo",
+          "description": "Clark apeló la suspensión. De no prosperar la apelación, se perderá el partido del domingo por la noche contra los Vikings"
+        },
+        {
+          "source": "ESPN",
+          "title": "Golden Boy: Barcelona y Real Madrid protagonizan gala",
+          "link": "https://espndeportes.espn.com/futbol/nota/_/id/17641295/golden-boy-2026-barcelona-real-madrid-premiados",
+          "description": "Pau Cubarsí y Felicia Schröder fueron elegidos los mejores futbolistas menores de 21 años en la ceremonia celebrada en Turín"
+        },
+        {
+          "source": "ESPN",
+          "title": "F1: Fred Vasseur renuncia como jefe de Ferrari",
+          "link": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17639667/f1-ferrari-fred-vasseur-renuncia-christian-horner",
+          "description": "Benedetto Vigna asumirá de manera interina la dirección de la escudería mientras Ferrari busca al sustituto de Vasseur."
+        },
+        {
+          "source": "ESPN",
+          "title": "FIFA vendió millón de entradas para Mundial 2027",
+          "link": "https://espndeportes.espn.com/futbol/mls/nota/_/id/17641742/fifa-boletos-millon-mundial-femenil",
+          "description": "La FIFA alcanzó la venta de un millón de entradas para el Mundial de fútbol femenino Brasil 2027 tras dos ofertas, la última lanzada este lunes."
+        },
+        {
+          "source": "ESPN",
+          "title": "F1: Critican a Kimi por saludar a primera ministra de Italia",
+          "link": "https://espndeportes.espn.com/deporte-motor/f1/nota/_/id/17638668/f1-criticas-kimi-antonelli-saludo-primera-ministra-italia-meloni",
+          "description": "El campeón de la Fórmula 1 envió un saludo a Giorgia Meloni y los jóvenes reunidos en un evento político"
+        }
+      ]
+    },
+    {
+      "video": 3,
+      "title": "Últimas noticias del fútbol",
+      "script": "¡Bienvenidos a Fútbol al Minuto!\nÚltimas noticias del fútbol.\n\nJaguas dominan a Steelers y consolidan su liderato divisional.\nEl equipo de Pittsburgh complica su carrera a la postemporada con esta derrota en Jacksonville\nFuente: ESPN.\n\nLakers cortó alas al final a Pelicans y se llevó apretada victoria.\nEsta vez Los Ángeles no se dejó sorprender en últimos segundos, y sacaron un apretado triunfo sobre New Orleans en un peleado partido de principio a fin.\nFuente: ESPN.\n\nLiga Femenil: Así se jugará la final del Apertura 2026.\nRayadas y América pelerarán por la corona del Apertura 2026, al dejar en el camino a Chivas y Pumas, respectivamente\nFuente: ESPN.\n\nAmérica golea a Pumas y se cita con Rayadas en la Final.\nAmérica se destapa en la segunda parte y  consigue un abultado marcador sobre las universitarias. Las Águilas buscarán el bicampeonato ante Rayadas.\nFuente: ESPN.\n\nVillacampa: Las 55 mil personas que vinieron deben estar orgullosas.\nAmérica registró una gran entrada en la semifinal de vuelta, detalle que destacó el estratega español.\nFuente: ESPN.\n\nSíguenos para más noticias del fútbol.",
+      "news": [
+        {
+          "source": "ESPN",
+          "title": "Jaguas dominan a Steelers y consolidan su liderato divisional",
+          "link": "https://espndeportes.espn.com/futbol-americano/nota/_/id/17642301/nfl-jaguars-vencen-a-steelers-monday-night-football",
+          "description": "El equipo de Pittsburgh complica su carrera a la postemporada con esta derrota en Jacksonville"
+        },
+        {
+          "source": "ESPN",
+          "title": "Lakers cortó alas al final a Pelicans y se llevó apretada victoria",
+          "link": "https://espndeportes.espn.com/basquetbol/nba/juego/_/juegoId/401910114/pelicans-lakers",
+          "description": "Esta vez Los Ángeles no se dejó sorprender en últimos segundos, y sacaron un apretado triunfo sobre New Orleans en un peleado partido de principio a fin."
+        },
+        {
+          "source": "ESPN",
+          "title": "Liga Femenil: Así se jugará la final del Apertura 2026",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17621071/liga-femenil-final-horarios-fechas-apertura-2026",
+          "description": "Rayadas y América pelerarán por la corona del Apertura 2026, al dejar en el camino a Chivas y Pumas, respectivamente"
+        },
+        {
+          "source": "ESPN",
+          "title": "América golea a Pumas y se cita con Rayadas en la Final",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17642086/liga-femenil-america-vs-pumas-semifinal-vuelta-goleada",
+          "description": "América se destapa en la segunda parte y  consigue un abultado marcador sobre las universitarias. Las Águilas buscarán el bicampeonato ante Rayadas."
+        },
+        {
+          "source": "ESPN",
+          "title": "Villacampa: Las 55 mil personas que vinieron deben estar orgullosas",
+          "link": "https://espndeportes.espn.com/futbol/mexico/nota/_/id/17642361/liga-femenil-america-vs-pumas-angel-villacampa-banorte",
+          "description": "América registró una gran entrada en la semifinal de vuelta, detalle que destacó el estratega español."
+        }
+      ]
+    }
+  ]
+}

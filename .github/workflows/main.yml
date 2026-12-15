@@ -22,9 +22,11 @@ jobs:
         with:
           python-version: "3.12"
 
+     
       - name: Instalar dependencias
         run: |
-          pip install gTTS Pillow "moviepy<2" requests edge-tts
+          pip install gTTS "Pillow<10" "moviepy<2" requests edge-tts
+
 
       - name: Crear plan diario
         run: python daily_digest.py
